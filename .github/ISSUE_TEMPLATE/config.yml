@@ -1,0 +1,22 @@
+# Coretsia
+#
+# Project: Coretsia Website
+# Authors: Vladyslav Mudrichenko and contributors
+# Copyright (c) 2026 Vladyslav Mudrichenko
+#
+# SPDX-FileCopyrightText: 2026 Vladyslav Mudrichenko
+# SPDX-License-Identifier: Apache-2.0
+#
+# For contributors list, see git history.
+# See LICENSE and NOTICE in this repository for full license information.
+
+blank_issues_enabled: false
+
+contact_links:
+  - name: Coretsia Design RFC discussions
+    url: https://github.com/coretsia/monorepo/discussions/categories/design-rfc
+    about: Use this for open design proposals, visual direction, website concepts, branding applications, and community feedback.
+
+  - name: Coretsia framework repository
+    url: https://github.com/coretsia/monorepo
+    about: Use this for framework source, canonical framework documentation, roadmap, architecture, and framework-level issues.

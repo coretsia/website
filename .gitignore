@@ -1,0 +1,82 @@
+# Coretsia
+#
+# Project: Coretsia Website
+# Authors: Vladyslav Mudrichenko and contributors
+# Copyright (c) 2026 Vladyslav Mudrichenko
+#
+# SPDX-FileCopyrightText: 2026 Vladyslav Mudrichenko
+# SPDX-License-Identifier: Apache-2.0
+#
+# For contributors list, see git history.
+# See LICENSE and NOTICE in this repository for full license information.
+
+# ---------------------------------------
+# OS / Editor / IDE
+# ---------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.idea/
+.vscode/
+.fleet/
+*.iml
+
+# ---------------------------------------
+# Environment files
+# ---------------------------------------
+.env
+.env.*
+!.env.example
+!.env.dist
+!.env.sample
+
+# ---------------------------------------
+# Dependencies
+# ---------------------------------------
+node_modules/
+vendor/
+
+# ---------------------------------------
+# Build output
+# ---------------------------------------
+dist/
+build/
+.out/
+.output/
+.next/
+.nuxt/
+.vercel/
+.netlify/
+
+# ---------------------------------------
+# Caches
+# ---------------------------------------
+.cache/
+.parcel-cache/
+.turbo/
+.vite/
+.phpunit.cache/
+
+# ---------------------------------------
+# Logs / temporary files
+# ---------------------------------------
+*.log
+*.tmp
+*.swp
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# ---------------------------------------
+# Coverage / reports
+# ---------------------------------------
+coverage/
+clover.xml
+
+# ---------------------------------------
+# Security / secrets
+# ---------------------------------------
+*.key
+*.pem
+*.p12

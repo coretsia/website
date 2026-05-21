@@ -1,0 +1,58 @@
+# Coretsia
+#
+# Project: Coretsia Website
+# Authors: Vladyslav Mudrichenko and contributors
+# Copyright (c) 2026 Vladyslav Mudrichenko
+#
+# SPDX-FileCopyrightText: 2026 Vladyslav Mudrichenko
+# SPDX-License-Identifier: Apache-2.0
+#
+# For contributors list, see git history.
+# See LICENSE and NOTICE in this repository for full license information.
+
+name: Design asset
+description: Accepted visual asset implementation.
+title: "Design asset: "
+labels: ["design", "asset"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template only for implementing accepted visual assets.
+
+        New visual direction proposals belong in the Coretsia monorepo Design RFC category.
+
+  - type: textarea
+    id: asset
+    attributes:
+      label: Asset
+      description: What asset should be added or changed?
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: Source decision
+      description: Link to the accepted RFC, discussion, issue, pull request, or decision record.
+    validations:
+      required: true
+
+  - type: textarea
+    id: format
+    attributes:
+      label: Format and location
+      description: What file format and repository location should be used?
+      placeholder: |
+        Format:
+        Location:
+    validations:
+      required: true
+
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: Any accessibility, licensing, sizing, color, export, or usage constraints.
+    validations:
+      required: false

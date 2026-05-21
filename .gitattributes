@@ -1,0 +1,88 @@
+# Coretsia
+#
+# Project: Coretsia Website
+# Authors: Vladyslav Mudrichenko and contributors
+# Copyright (c) 2026 Vladyslav Mudrichenko
+#
+# SPDX-FileCopyrightText: 2026 Vladyslav Mudrichenko
+# SPDX-License-Identifier: Apache-2.0
+#
+# For contributors list, see git history.
+# See LICENSE and NOTICE in this repository for full license information.
+
+# Default text normalization.
+* text=auto
+
+# Repository meta.
+.editorconfig  text eol=lf
+.gitattributes text eol=lf
+.gitignore     text eol=lf
+
+# Legal files.
+LICENSE text eol=lf
+NOTICE  text eol=lf
+
+# Documentation.
+*.md  text eol=lf
+*.txt text eol=lf
+
+# Configuration.
+*.json  text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.xml   text eol=lf
+*.env   text eol=lf
+*.env.* text eol=lf
+.env*   text eol=lf
+*.lock  text eol=lf
+
+# Web source.
+*.html text eol=lf
+*.css  text eol=lf
+*.scss text eol=lf
+*.js   text eol=lf
+*.jsx  text eol=lf
+*.ts   text eol=lf
+*.tsx  text eol=lf
+*.vue  text eol=lf
+
+# PHP, if website tooling later needs it.
+*.php  text eol=lf diff=php
+*.phpt text eol=lf
+
+# Shell scripts.
+*.sh   text eol=lf
+*.bash text eol=lf
+*.zsh  text eol=lf
+*.ps1  text eol=lf
+
+# Windows scripts.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Vector assets.
+*.svg text eol=lf
+
+# Images.
+*.png  -text
+*.jpg  -text
+*.jpeg -text
+*.gif  -text
+*.webp -text
+*.ico  -text
+
+# Archives / binaries.
+*.pdf  -text
+*.zip  -text
+*.gz   -text
+*.tgz  -text
+*.tar  -text
+*.7z   -text
+
+# Fonts / media.
+*.woff  -text
+*.woff2 -text
+*.ttf   -text
+*.eot   -text
+*.mp4   -text
+*.mov   -text

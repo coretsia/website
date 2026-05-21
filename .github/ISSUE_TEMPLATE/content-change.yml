@@ -1,0 +1,48 @@
+# Coretsia
+#
+# Project: Coretsia Website
+# Authors: Vladyslav Mudrichenko and contributors
+# Copyright (c) 2026 Vladyslav Mudrichenko
+#
+# SPDX-FileCopyrightText: 2026 Vladyslav Mudrichenko
+# SPDX-License-Identifier: Apache-2.0
+#
+# For contributors list, see git history.
+# See LICENSE and NOTICE in this repository for full license information.
+
+name: Content change
+description: Copy, wording, navigation, or page content change.
+title: "Content: "
+labels: ["content"]
+body:
+  - type: textarea
+    id: current
+    attributes:
+      label: Current content
+      description: What exists now?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed content
+      description: What should change?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: Why is this change needed?
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: Source decision or discussion
+      description: Link to the accepted discussion, decision record, issue, or related context if applicable.
+    validations:
+      required: false

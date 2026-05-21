@@ -1,0 +1,60 @@
+# Coretsia
+#
+# Project: Coretsia Website
+# Authors: Vladyslav Mudrichenko and contributors
+# Copyright (c) 2026 Vladyslav Mudrichenko
+#
+# SPDX-FileCopyrightText: 2026 Vladyslav Mudrichenko
+# SPDX-License-Identifier: Apache-2.0
+#
+# For contributors list, see git history.
+# See LICENSE and NOTICE in this repository for full license information.
+
+name: Website task
+description: Concrete implementation task for the Coretsia website.
+title: "Website: "
+labels: ["website"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for concrete website implementation work.
+
+        Open-ended design direction and visual identity discussions belong in the Coretsia monorepo Design RFC category.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What should be implemented?
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: Source decision or discussion
+      description: Link to the accepted discussion, decision record, issue, or related context.
+      placeholder: "https://github.com/coretsia/monorepo/discussions/..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is included and what is explicitly out of scope?
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: What must be true for this task to be complete?
+      placeholder: |
+        - ...
+        - ...
+        - ...
+    validations:
+      required: true
